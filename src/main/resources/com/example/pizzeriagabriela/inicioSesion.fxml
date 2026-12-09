@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="410.0" prefWidth="364.0" styleClass="fondo" stylesheets="@../../../estilos/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="service.ControllerInicioSesion">
+   <children>
+      <HBox prefHeight="400.0" prefWidth="600.0">
+         <children>
+            <VBox prefHeight="200.0" prefWidth="300.0">
+               <children>
+                  <ImageView fitHeight="400.0" fitWidth="300.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../imagenes/pizzaFondo.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </VBox>
+            <VBox prefHeight="200.0" prefWidth="300.0">
+               <children>
+                  <VBox prefHeight="200.0" prefWidth="100.0" stylesheets="@../../../estilos/estilos.css">
+                     <children>
+                        <ImageView fitHeight="100.0" fitWidth="180.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../../imagenes/iconoPizza.png" />
+                           </image>
+                           <VBox.margin>
+                              <Insets left="30.0" top="10.0" />
+                           </VBox.margin></ImageView>
+                        <Label styleClass="titulo" stylesheets="@../../../estilos/estilos.css" text="Iniciar Sesión" textAlignment="CENTER">
+                           <VBox.margin>
+                              <Insets left="30.0" />
+                           </VBox.margin></Label>
+                     </children>
+                     <VBox.margin>
+                        <Insets left="40.0" />
+                     </VBox.margin>
+                  </VBox>
+                  <HBox prefHeight="100.0" prefWidth="300.0">
+                     <children>
+                        <TextField fx:id="usuario" prefHeight="20.0" prefWidth="250.0" promptText="Usuario">
+                           <HBox.margin>
+                              <Insets left="10.0" />
+                           </HBox.margin>
+                        </TextField>
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="100.0" prefWidth="300.0">
+                     <children>
+                        <PasswordField fx:id="pass" prefHeight="20.0" prefWidth="250.0" promptText="Contraseña">
+                           <HBox.margin>
+                              <Insets left="10.0" />
+                           </HBox.margin>
+                        </PasswordField>
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="100.0" prefWidth="300.0">
+                     <children>
+                        <Button mnemonicParsing="false" onAction="#loginInicio" prefHeight="20.0" prefWidth="250.0" styleClass="boton" stylesheets="@../../../estilos/estilos.css" text="Entrar">
+                           <HBox.margin>
+                              <Insets left="10.0" />
+                           </HBox.margin>
+                        </Button>
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="100.0" prefWidth="200.0">
+                     <children>
+                        <Label alignment="CENTER" contentDisplay="CENTER" text="¿No tienes Cuenta?" textAlignment="CENTER" textOverrun="CLIP">
+                           <font>
+                              <Font name="System Bold" size="14.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="70.0" />
+                           </HBox.margin>
+                        </Label>
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="100.0" prefWidth="200.0">
+                     <children>
+                        <Button mnemonicParsing="false" onAction="#irRegistro" styleClass="botonSecundario" stylesheets="@../../../estilos/estilos.css" text="Registrar">
+                           <HBox.margin>
+                              <Insets left="90.0" />
+                           </HBox.margin></Button>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </children></HBox>
+   </children>
+</AnchorPane>

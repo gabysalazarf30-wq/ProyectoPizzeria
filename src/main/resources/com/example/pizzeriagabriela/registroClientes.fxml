@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="358.0" prefWidth="473.0" styleClass="fondo" stylesheets="@../../../estilos/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="service.ControllerRegistroClientes">
+   <children>
+      <HBox prefHeight="358.0" prefWidth="473.0">
+         <children>
+            <VBox prefHeight="200.0" prefWidth="350.0">
+               <children>
+                  <HBox prefHeight="100.0" prefWidth="200.0">
+                     <children>
+                        <VBox prefHeight="200.0" prefWidth="100.0">
+                           <children>
+                              <ImageView fitHeight="80.0" fitWidth="150.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../../../imagenes/pizzaIco.png" />
+                                 </image>
+                              </ImageView>
+                           </children>
+                        </VBox>
+                        <VBox prefHeight="80.0" prefWidth="195.0">
+                           <children>
+                              <Label styleClass="label-titulos" stylesheets="@../../../estilos/estilos.css" text="Registro">
+                                 <VBox.margin>
+                                    <Insets top="10.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <Label prefHeight="17.0" prefWidth="214.0" styleClass="textoSec" stylesheets="@../../../estilos/estilos.css" text="Crea tu cuenta de Cliente">
+                                 <VBox.margin>
+                                    <Insets top="10.0" />
+                                 </VBox.margin>
+                              </Label>
+                           </children>
+                        </VBox>
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="100.0" prefWidth="200.0">
+                     <children>
+                        <TextField fx:id="nomApe" prefHeight="20.0" prefWidth="250.0" promptText="Nombre y Apellidos">
+                           <HBox.margin>
+                              <Insets left="20.0" />
+                           </HBox.margin></TextField>
+                     </children></HBox>
+                  <HBox prefHeight="100.0" prefWidth="200.0">
+                     <children>
+                        <TextField fx:id="usuario" prefHeight="20.0" prefWidth="250.0" promptText="Usuario">
+                           <HBox.margin>
+                              <Insets left="20.0" />
+                           </HBox.margin></TextField>
+                     </children></HBox>
+                  <HBox prefHeight="100.0" prefWidth="200.0">
+                     <children>
+                        <TextField fx:id="email" prefHeight="20.0" prefWidth="250.0" promptText="Correo electrónico">
+                           <HBox.margin>
+                              <Insets left="20.0" />
+                           </HBox.margin></TextField>
+                     </children></HBox>
+                  <HBox prefHeight="100.0" prefWidth="200.0">
+                     <children>
+                        <PasswordField fx:id="contrasena" prefHeight="20.0" prefWidth="250.0" promptText="Contraseña">
+                           <HBox.margin>
+                              <Insets left="20.0" />
+                           </HBox.margin></PasswordField>
+                     </children></HBox>
+                  <HBox prefHeight="100.0" prefWidth="200.0">
+                     <children>
+                        <PasswordField fx:id="confiContra" prefHeight="20.0" prefWidth="250.0" promptText="Confirmar Contraseña">
+                           <HBox.margin>
+                              <Insets left="20.0" />
+                           </HBox.margin></PasswordField>
+                     </children></HBox>
+                  <HBox prefHeight="100.0" prefWidth="200.0">
+                     <children>
+                        <Button mnemonicParsing="false" onAction="#registrarClientes" prefHeight="20.0" prefWidth="250.0" styleClass="boton" stylesheets="@../../../estilos/estilos.css" text="Registrarse">
+                           <HBox.margin>
+                              <Insets left="20.0" />
+                           </HBox.margin>
+                        </Button>
+                     </children></HBox>
+                  <HBox prefHeight="100.0" prefWidth="200.0">
+                     <children>
+                        <Button mnemonicParsing="false" onAction="#volverLogin" styleClass="botonSecundario" stylesheets="@../../../estilos/estilos.css" text="Volver al login">
+                           <HBox.margin>
+                              <Insets left="80.0" />
+                           </HBox.margin>
+                        </Button>
+                     </children></HBox>
+               </children>
+            </VBox>
+            <VBox prefHeight="200.0" prefWidth="300.0">
+               <children>
+                  <ImageView fitHeight="400.0" fitWidth="300.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../imagenes/LogoPizzería.png" />
+                     </image>
+                  </ImageView>
+               </children></VBox>
+         </children>
+      </HBox>
+   </children>
+</AnchorPane>

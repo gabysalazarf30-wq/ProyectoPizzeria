@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="410.0" prefWidth="364" styleClass="fondo" stylesheets="@../../../estilos/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="service.ControllerInicio1">
+   <children>
+      <VBox prefHeight="410.0" prefWidth="364.0">
+         <children>
+            <HBox minWidth="410.0" prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <VBox minWidth="300.0" prefHeight="150.0" prefWidth="300.0">
+                     <children>
+                        <Label styleClass="label-titulos" stylesheets="@../../../estilos/estilos.css" text="Bienvenido Propietario">
+                           <VBox.margin>
+                              <Insets left="30.0" top="30.0" />
+                           </VBox.margin></Label>
+                        <Label styleClass="textoSec" stylesheets="@../../../estilos/estilos.css" text="Gestiona tu pizzería desde aquí">
+                           <VBox.margin>
+                              <Insets left="30.0" top="10.0" />
+                           </VBox.margin></Label>
+                     </children>
+                  </VBox>
+                  <ImageView fitHeight="100.0" fitWidth="152.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../imagenes/IconoCasa.png" />
+                     </image></ImageView>
+               </children>
+            </HBox>
+            <HBox prefHeight="120.0" prefWidth="364.0">
+               <children>
+                  <VBox prefHeight="202.0" prefWidth="114.0" styleClass="VBox" stylesheets="@../../../estilos/estilos.css">
+                     <children>
+                        <ImageView fitHeight="60.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../../imagenes/pizzaIconoo.png" />
+                           </image>
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin></ImageView>
+                        <Label fx:id="pizzas" styleClass="label-titulos" stylesheets="@../../../estilos/estilos.css">
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin>
+                        </Label>
+                        <Label styleClass="textoSec" stylesheets="@../../../estilos/estilos.css" text="Pizzas">
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin>
+                        </Label>
+                     </children>
+                     <HBox.margin>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                     </HBox.margin>
+                  </VBox>
+                  <VBox layoutX="10.0" layoutY="10.0" prefHeight="202.0" prefWidth="114.0" styleClass="VBox" stylesheets="@../../../estilos/estilos.css">
+                     <children>
+                        <ImageView fitHeight="60.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../../imagenes/clienteIco.png" />
+                           </image>
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin></ImageView>
+                        <Label fx:id="clientes" styleClass="label-titulos" stylesheets="@../../../estilos/estilos.css">
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin></Label>
+                        <Label styleClass="textoSec" stylesheets="@../../../estilos/estilos.css" text="Clientes">
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin></Label>
+                     </children>
+                     <HBox.margin>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                     </HBox.margin>
+                  </VBox>
+                  <VBox layoutX="210.0" layoutY="10.0" prefHeight="202.0" prefWidth="114.0" styleClass="VBox" stylesheets="@../../../estilos/estilos.css">
+                     <children>
+                        <ImageView fitHeight="60.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../../imagenes/carritoIco.png" />
+                           </image>
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin></ImageView>
+                        <Label fx:id="pedidos" styleClass="label-titulos" stylesheets="@../../../estilos/estilos.css">
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin></Label>
+                        <Label styleClass="textoSec" stylesheets="@../../../estilos/estilos.css" text="Pedidos">
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin></Label>
+                     </children>
+                     <HBox.margin>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                     </HBox.margin>
+                  </VBox>
+                  <VBox layoutX="410.0" layoutY="10.0" prefHeight="202.0" prefWidth="114.0" styleClass="VBox" stylesheets="@../../../estilos/estilos.css">
+                     <children>
+                        <ImageView fitHeight="60.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../../imagenes/monedas.png" />
+                           </image>
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin></ImageView>
+                        <Label fx:id="dinero" styleClass="label-titulos" stylesheets="@../../../estilos/estilos.css">
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin></Label>
+                        <Label styleClass="textoSec" stylesheets="@../../../estilos/estilos.css" text="Disponibles">
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin></Label>
+                     </children>
+                     <HBox.margin>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                     </HBox.margin>
+                  </VBox>
+               </children></HBox>
+            <AnchorPane minWidth="410.0" prefHeight="100.0" prefWidth="410.0">
+               <children>
+                  <ImageView fitHeight="100.0" fitWidth="410.0" pickOnBounds="true">
+                     <image>
+                        <Image url="@../../../imagenes/piedePizza.png" />
+                     </image>
+                  </ImageView>
+               </children>
+               <VBox.margin>
+                  <Insets top="10.0" />
+               </VBox.margin>
+            </AnchorPane>
+         </children></VBox>
+   </children>
+</AnchorPane>

@@ -1,0 +1,121 @@
+.imagen{
+        -fx-background-image: url("../imagenes/pizzaFondo.png");
+        -fx-background-repeat: no-repeat;
+        -fx-background-position: center center;
+        -fx-background-size: cover;
+}
+.fondo{
+    -fx-background-color: #FDF0E0;
+}
+.boton {
+    -fx-background-color: #B00000;
+    -fx-text-fill: white;
+    -fx-font-family: "Poppins";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-cursor: hand;
+    -fx-padding: 5px 10px;
+}
+
+.boton-entrar:hover {
+    -fx-background-color: #8B0000;
+}
+
+.botonSecundario {
+    -fx-background-color: transparent;
+    -fx-border-color: #800000;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 15px;
+    -fx-background-radius: 15px;
+    -fx-text-fill: #800000;
+    -fx-font-family: "Poppins";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 5px 10px;
+    -fx-cursor: hand;
+}
+
+.botonSecundario:hover {
+    -fx-background-color: #800000;
+    -fx-text-fill: #FDF0E0;
+}
+
+.titulo {
+    -fx-font-family: "Poppins";
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #800000;
+    -fx-alignment: center;
+}
+.label-titulos{
+    -fx-font-family: "Poppins";
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #090808;
+
+}
+.textoSec{
+    -fx-font-family: "Poppins";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #090808;
+}
+
+.menu-lateral {
+
+    -fx-background-color: #800000;
+
+}
+.boton-Menu{
+    -fx-background-color: transparent;
+    -fx-font-family: "Poppins";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+
+}
+/* Fondo de toda la cabecera */
+.tabla-pizzas .column-header-background {
+    -fx-background-color: #800000;
+}
+
+/* Cada columna */
+.tabla-pizzas .column-header,
+.tabla-pizzas .filler {
+    -fx-background-color: #800000;
+    -fx-border-color: #A64B4B;
+    -fx-size: 40px;
+}
+
+/* Texto de la cabecera */
+.tabla-pizzas .column-header .label {
+    -fx-background-color: transparent;
+    -fx-text-fill: #FDF0E0;
+    -fx-font-family: "Poppins";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+.label-red{
+    -fx-text-fill: #800000;
+    -fx-font-family: "Poppins";
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+
+}
+.VBox {
+    -fx-background-color: #f1ebe7;
+    -fx-background-radius: 12px;
+    -fx-alignment: center;
+
+}
+
+.btn-editar-borrar {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ae0b0b;
+    -fx-font-size: 16px;
+    -fx-cursor: hand;
+}
+
+

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" styleClass="fondo" stylesheets="@../../../estilos/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="service.ControllerInicioClientes">
+   <children>
+      <BorderPane prefHeight="200.0" prefWidth="200.0">
+         <top>
+            <HBox prefHeight="50.0" prefWidth="600.0" BorderPane.alignment="CENTER">
+               <children>
+                  <Label styleClass="label-red" stylesheets="@../../../estilos/estilos.css" text="Menú">
+                     <HBox.margin>
+                        <Insets left="10.0" top="10.0" />
+                     </HBox.margin>
+                  </Label>
+                  <Button mnemonicParsing="false" onAction="#mostrarDrawer" styleClass="boton" stylesheets="@../../../estilos/estilos.css" text="☰">
+                     <HBox.margin>
+                        <Insets left="5.0" top="10.0" />
+                     </HBox.margin></Button>
+               </children>
+            </HBox>
+         </top>
+         <left>
+            <VBox fx:id="drawer" prefHeight="200.0" prefWidth="180.0" styleClass="menu-lateral" stylesheets="@../../../estilos/estilos.css" BorderPane.alignment="CENTER">
+               <children>
+                  <ImageView fitHeight="75.0" fitWidth="96.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../imagenes/LogotipoMenu.png" />
+                     </image>
+                     <VBox.margin>
+                        <Insets top="10.0" />
+                     </VBox.margin>
+                  </ImageView>
+                  <Button fx:id="inicio" layoutX="10.0" layoutY="160.0" mnemonicParsing="false" onAction="#mostrarInicio" styleClass="boton-Menu" stylesheets="@../../../estilos/estilos.css" text="Inicio">
+                     <VBox.margin>
+                        <Insets bottom="15.0" left="5.0" top="10.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="carta" layoutX="10.0" layoutY="160.0" mnemonicParsing="false" onAction="#mostrarCarta" styleClass="boton-Menu" stylesheets="@../../../estilos/estilos.css" text="Carta">
+                     <VBox.margin>
+                        <Insets bottom="15.0" left="5.0" top="10.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="misPedidos" layoutX="10.0" layoutY="160.0" mnemonicParsing="false" onAction="#mostrarMisPedidos" styleClass="boton-Menu" stylesheets="@../../../estilos/estilos.css" text="Mis pedidos">
+                     <VBox.margin>
+                        <Insets bottom="15.0" left="5.0" top="10.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="miPerfil" layoutX="10.0" layoutY="211.0" mnemonicParsing="false" onAction="#mostrarMiPerfil" styleClass="boton-Menu" stylesheets="@../../../estilos/estilos.css" text="Mi perfil">
+                     <VBox.margin>
+                        <Insets bottom="15.0" left="5.0" top="10.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="cerrarSesion" layoutX="10.0" layoutY="236.0" mnemonicParsing="false" onAction="#mostrarCerrarSesion" styleClass="boton-Menu" stylesheets="@../../../estilos/estilos.css" text="Cerrar Sesión">
+                     <VBox.margin>
+                        <Insets bottom="15.0" left="5.0" top="10.0" />
+                     </VBox.margin>
+                  </Button>
+               </children></VBox>
+         </left>
+         <center>
+            <StackPane fx:id="cargarcontenedores" prefHeight="150.0" prefWidth="200.0" BorderPane.alignment="CENTER" />
+         </center>
+      </BorderPane>
+   </children>
+</StackPane>

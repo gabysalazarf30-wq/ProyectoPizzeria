@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="410.0" prefWidth="364.0" styleClass="fondo" stylesheets="@../../../estilos/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="service.ControllerTopCliente">
+   <children>
+      <VBox prefHeight="410.0" prefWidth="364.0">
+         <children>
+            <Label fx:id="clientes" prefHeight="100.0" prefWidth="364.0" styleClass="label-red" stylesheets="@../../../estilos/estilos.css" text="Clientes que mas compran">
+               <VBox.margin>
+                  <Insets left="50.0" />
+               </VBox.margin></Label>
+            <TableView prefHeight="270.0" prefWidth="344.0" styleClass="tabla-pizzas" stylesheets="@../../../estilos/estilos.css">
+              <columns>
+                <TableColumn maxWidth="1.7976931348623157E308" prefWidth="170.0" resizable="false" text="Clientes" />
+                <TableColumn maxWidth="1.7976931348623157E308" prefWidth="170.0" resizable="false" text="Numero de Pedidos" />
+              </columns>
+               <VBox.margin>
+                  <Insets bottom="20.0" left="10.0" right="10.0" />
+               </VBox.margin>
+               <columnResizePolicy>
+                  <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+               </columnResizePolicy>
+            </TableView>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

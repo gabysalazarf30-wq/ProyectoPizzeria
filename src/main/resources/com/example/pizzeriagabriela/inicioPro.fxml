@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" onMouseClicked="#cerrarDrawer" prefHeight="400.0" prefWidth="600.0" styleClass="fondo" stylesheets="@../../../estilos/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="service.ControllerInicioPro">
+   <children>
+      <BorderPane prefHeight="400.0" prefWidth="500.0">
+         <top>
+            <HBox BorderPane.alignment="CENTER">
+               <children>
+                  <Label styleClass="label-red" stylesheets="@../../../estilos/estilos.css" text="Menú">
+                     <HBox.margin>
+                        <Insets left="10.0" top="4.0" />
+                     </HBox.margin>
+                  </Label>
+                  <Button mnemonicParsing="false" onAction="#mostraDrawer" styleClass="boton" stylesheets="@../../../estilos/estilos.css" text="☰">
+                     <HBox.margin>
+                        <Insets bottom="5.0" left="5.0" />
+                     </HBox.margin>
+                  </Button>
+               </children>
+            </HBox>
+         </top>
+         <center>
+            <StackPane fx:id="cargarContenedores" prefHeight="150.0" prefWidth="200.0" BorderPane.alignment="CENTER" />
+         </center>
+         <left>
+            <VBox fx:id="drawer" maxHeight="1.7976931348623157E308" minHeight="0.0" prefHeight="351.0" prefWidth="180.0" styleClass="menu-lateral" stylesheets="@../../../estilos/estilos.css" BorderPane.alignment="CENTER">
+               <children>
+                  <ImageView fitHeight="110.0" fitWidth="135.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../imagenes/LogotipoMenu.png" />
+                     </image>
+                  </ImageView>
+                  <Button fx:id="inicio" mnemonicParsing="false" onAction="#mostrarInicio" styleClass="boton-Menu" stylesheets="@../../../estilos/estilos.css" text="Inicio">
+                     <VBox.margin>
+                        <Insets bottom="15.0" left="10.0" top="5.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="pizzas" mnemonicParsing="false" onAction="#mostrarPizza" styleClass="boton-Menu" stylesheets="@../../../estilos/estilos.css" text="Pizzas">
+                     <VBox.margin>
+                        <Insets bottom="15.0" left="10.0" top="5.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="clientes" mnemonicParsing="false" onAction="#mostrarClientes" styleClass="boton-Menu" stylesheets="@../../../estilos/estilos.css" text="Clientes">
+                     <VBox.margin>
+                        <Insets bottom="15.0" left="10.0" top="5.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="topClientes" mnemonicParsing="false" onAction="#mostrarTopClientes" styleClass="boton-Menu" stylesheets="@../../../estilos/estilos.css" text="Top Clientes">
+                     <VBox.margin>
+                        <Insets bottom="15.0" left="10.0" top="5.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="pedidos" mnemonicParsing="false" onAction="#MostrarPedidos" styleClass="boton-Menu" stylesheets="@../../../estilos/estilos.css" text="Pedidos">
+                     <VBox.margin>
+                        <Insets bottom="15.0" left="10.0" top="5.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="cerrarSesion" mnemonicParsing="false" onAction="#cerrarSesion" styleClass="boton-Menu" stylesheets="@../../../estilos/estilos.css" text="Cerrar Sesión">
+                     <VBox.margin>
+                        <Insets bottom="15.0" left="10.0" top="5.0" />
+                     </VBox.margin>
+                  </Button>
+               </children>
+               <BorderPane.margin>
+                  <Insets right="10.0" />
+               </BorderPane.margin>
+            </VBox>
+         </left>
+      </BorderPane>
+   </children>
+</StackPane>
