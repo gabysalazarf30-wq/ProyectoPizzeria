@@ -89,4 +89,17 @@ public class UsuarioDAO {
 
         return  totalCliente;
     }
+
+    public boolean desactivarCliente(int id) throws SQLException {
+
+        String sql = "UPDATE usuraios SET activa = false WHERE id = ?";
+
+        try (Connection con = conexionBD.abrirConexion();
+             PreparedStatement ps = con.prepareStatement(sql)) {
+
+            ps.setInt(1, id);
+
+            return ps.executeUpdate() > 0;
+        }
+    }
 }

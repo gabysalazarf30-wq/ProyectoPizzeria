@@ -49,8 +49,6 @@ public class PizzasDAO {
 
             return ps.executeUpdate() > 0;
         }
-
-
     }
 
     public ObservableList<PizzasEntity> listarPizzas() throws SQLException {
@@ -70,6 +68,10 @@ public class PizzasDAO {
                     pizza.setId(rs.getInt("id"));
                     pizza.setNombre(rs.getString("nombre"));
                     pizza.setPrecio(rs.getDouble("precio"));
+                    pizza.setDescripcion(rs.getString("descripcion"));
+                    pizza.setImagen(rs.getString("imagen"));
+                    pizza.setImagen(rs.getString("imagen"));
+
 
                     lista.add(pizza);
                 }
@@ -79,7 +81,7 @@ public class PizzasDAO {
 
     public boolean agregarPizza(PizzasEntity nuevaPizza) throws SQLException {
 
-        String sql = "INSERT INTO pizzas(nombre, descripcion, precio, imagen, activo) VALUES (?,?,?,?,true);";
+        String sql = "INSERT INTO pizzas(nombre, descripcion, precio, imagen, activa) VALUES (?,?,?,?,true);";
 
         Connection con = conexionBD.abrirConexion();
 
@@ -87,7 +89,7 @@ public class PizzasDAO {
 
         ps.setString(1, nuevaPizza.getNombre());
         ps.setString(2, nuevaPizza.getDescripcion());
-        ps.setDouble(3, nuevaPizza.getId());
+        ps.setDouble(3, nuevaPizza.getPrecio());
         ps.setString(4, nuevaPizza.getImagen());
 
         int res = ps.executeUpdate();
@@ -96,5 +98,29 @@ public class PizzasDAO {
 
         return res > 0;
 
+    }
+
+    public boolean modificarPizza(PizzasEntity modificarPizza) throws SQLException {
+
+        String sql = "UPDATE pizzas SET nombre = ?, descripcion = ?, precio = ?, imagen = ? WHERE id = ?";
+
+        try (Connection con = conexionBD.abrirConexion();
+             PreparedStatement ps = con.prepareStatement(sql)) {
+
+            System.out.println("ID recibido: " + modificarPizza.getId());
+            System.out.println("Nombre: " + modificarPizza.getNombre());
+
+            ps.setString(1, modificarPizza.getNombre());
+            ps.setString(2, modificarPizza.getDescripcion());
+            ps.setDouble(3, modificarPizza.getPrecio());
+            ps.setString(4, modificarPizza.getImagen());
+            ps.setInt(5, modificarPizza.getId());
+
+            int res = ps.executeUpdate();
+
+            System.out.println("Filas modificadas: " + res);
+
+            return res > 0;
+        }
     }
 }

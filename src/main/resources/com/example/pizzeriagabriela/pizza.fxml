@@ -32,10 +32,9 @@
             </HBox>
             <TableView fx:id="tablaPizzas" prefHeight="290.0" prefWidth="344.0" styleClass="tabla-pizzas" stylesheets="@../../../estilos/estilos.css">
               <columns>
-                <TableColumn fx:id="pizza" prefWidth="88.0" resizable="false" text="Nombre" />
-                <TableColumn fx:id="precio" prefWidth="88.0" resizable="false" text="Precio" />
-                  <TableColumn fx:id="stock" prefWidth="88.0" resizable="false" text="Stock" />
-                  <TableColumn fx:id="colAcciones" maxWidth="1.7976931348623157E308" prefWidth="88.0" resizable="false" text="Acciones" />
+                <TableColumn fx:id="pizza" prefWidth="107.99999713897705" resizable="false" text="Nombre" />
+                <TableColumn fx:id="precio" prefWidth="93.3333511352539" resizable="false" text="Precio" />
+                  <TableColumn fx:id="colAcciones" maxWidth="1.7976931348623157E308" prefWidth="125.66667175292969" resizable="false" text="Acciones" />
               </columns>
                <VBox.margin>
                   <Insets bottom="20.0" left="10.0" right="10.0" />

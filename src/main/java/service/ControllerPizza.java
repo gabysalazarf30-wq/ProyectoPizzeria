@@ -1,6 +1,5 @@
 package service;
 
-import entity.PedidosEntity;
 import entity.PizzasEntity;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
@@ -8,6 +7,7 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
 import javafx.scene.Scene;
 import javafx.scene.control.*;
+import javafx.scene.control.cell.PropertyValueFactory;
 import javafx.scene.layout.HBox;
 import javafx.stage.Stage;
 import modelo.ConexionBD;
@@ -28,7 +28,7 @@ public class ControllerPizza {
     @FXML
     public TableColumn<PizzasEntity, String> pizza;
     @FXML
-    public TableColumn<PizzasEntity, String> precio;
+    public TableColumn<PizzasEntity, Double> precio;
     @FXML
     public TableColumn<PizzasEntity, String> stock;
     @FXML
@@ -46,6 +46,10 @@ public class ControllerPizza {
         iconoMas.setIconColor(Color.WHITE);
 
         agregarPizza.setGraphic(iconoMas);
+
+        pizza.setCellValueFactory(new PropertyValueFactory<>("nombre"));
+
+        precio.setCellValueFactory(new PropertyValueFactory<>("precio"));
 
         cargarPizzas();
 
@@ -77,7 +81,12 @@ public class ControllerPizza {
 
                 btnEditar.setOnAction(event -> {
                     PizzasEntity pizza = getTableView().getItems().get(getIndex());
-                    editarPizza(pizza);
+
+                    try {
+                        editarPizza(pizza, event);
+                    } catch (IOException e) {
+                        throw new RuntimeException(e);
+                    }
                 });
 
                 btnBorrar.setOnAction(event -> {
@@ -111,14 +120,18 @@ public class ControllerPizza {
         }
     }
 
-    private void editarPizza(PizzasEntity pizza) throws IOException {
+    private void editarPizza(PizzasEntity pizza, ActionEvent event) throws IOException {
 
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/com/example/PizzeriaGabriela/modificarPizza.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 600, 400);
 
-        Stage stage = (Stage)((Node)(actionEvent.getSource())).getScene().getWindow();
+        Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
 
-        stage.setTitle("Pizzaria La Napolitana");
+        ControllerModificarPizza controller = fxmlLoader.getController();
+
+        controller.recibirPizza(pizza);
+
+        stage.setTitle("Pizzeria La Napolitana");
         stage.setScene(scene);
         stage.show();
 
@@ -131,7 +144,7 @@ public class ControllerPizza {
 
         Stage stage = (Stage)((Node)(actionEvent.getSource())).getScene().getWindow();
 
-        stage.setTitle("Pizzaria La Napolitana");
+        stage.setTitle("Pizzeria La Napolitana");
         stage.setScene(scene);
         stage.show();
     }

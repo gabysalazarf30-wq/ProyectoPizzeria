@@ -10,5 +10,6 @@ module com.example.pizzeriagabriela {
 
     opens com.example.pizzeriagabriela to javafx.fxml;
     opens service to javafx.fxml;
+    opens entity to javafx.base;
     exports com.example.pizzeriagabriela;
 }

@@ -18,12 +18,12 @@
                   <Insets bottom="20.0" left="10.0" right="10.0" />
                </VBox.margin>
             </TextField>
-            <TableView prefHeight="200.0" prefWidth="150.0" styleClass="tabla-pizzas" stylesheets="@../../../estilos/estilos.css">
+            <TableView fx:id="tablaClientes" prefHeight="200.0" prefWidth="150.0" styleClass="tabla-pizzas" stylesheets="@../../../estilos/estilos.css">
               <columns>
-                  <TableColumn minWidth="20.0" prefWidth="100.0" text="Nombre" />
-                <TableColumn minWidth="20.0" prefWidth="100.0" text="Usuario" />
-                <TableColumn minWidth="20.0" prefWidth="100.0" text="Correo" />
-                  <TableColumn minWidth="20.0" prefWidth="100.0" text="Acción" />
+                  <TableColumn fx:id="nombre" minWidth="20.0" prefWidth="100.0" text="Nombre" />
+                <TableColumn fx:id="usuario" minWidth="20.0" prefWidth="100.0" text="Usuario" />
+                <TableColumn fx:id="email" minWidth="20.0" prefWidth="100.0" text="Correo" />
+                  <TableColumn fx:id="colAcciones" minWidth="20.0" prefWidth="100.0" text="Acción" />
               </columns>
                <VBox.margin>
                   <Insets left="20.0" right="20.0" />
