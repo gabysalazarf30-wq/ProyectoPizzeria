@@ -12,10 +12,10 @@
                <VBox.margin>
                   <Insets left="50.0" />
                </VBox.margin></Label>
-            <TableView prefHeight="270.0" prefWidth="344.0" styleClass="tabla-pizzas" stylesheets="@../../../estilos/estilos.css">
+            <TableView fx:id="TopClientes" prefHeight="270.0" prefWidth="344.0" styleClass="tabla-pizzas" stylesheets="@../../../estilos/estilos.css">
               <columns>
-                <TableColumn maxWidth="1.7976931348623157E308" prefWidth="170.0" resizable="false" text="Clientes" />
-                <TableColumn maxWidth="1.7976931348623157E308" prefWidth="170.0" resizable="false" text="Numero de Pedidos" />
+                <TableColumn fx:id="nombreCliente" maxWidth="1.7976931348623157E308" prefWidth="189.66669178009033" resizable="false" text="Clientes" />
+                <TableColumn fx:id="NumPedidos" maxWidth="1.7976931348623157E308" prefWidth="148.9999542236328" resizable="false" text="Numero de Pedidos" />
               </columns>
                <VBox.margin>
                   <Insets bottom="20.0" left="10.0" right="10.0" />

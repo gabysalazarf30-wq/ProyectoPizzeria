@@ -55,7 +55,7 @@ public class PizzasDAO {
 
         ObservableList<PizzasEntity> lista = FXCollections.observableArrayList();
 
-        String sql = "SELECT * FROM pizzas WHERE activa = true";
+        String sql = "SELECT * FROM pizzas WHERE activo = true";
 
             Connection con = conexionBD.abrirConexion();
             PreparedStatement ps = con.prepareStatement(sql);
@@ -69,7 +69,6 @@ public class PizzasDAO {
                     pizza.setNombre(rs.getString("nombre"));
                     pizza.setPrecio(rs.getDouble("precio"));
                     pizza.setDescripcion(rs.getString("descripcion"));
-                    pizza.setImagen(rs.getString("imagen"));
                     pizza.setImagen(rs.getString("imagen"));
 
 

@@ -1,6 +1,7 @@
 package service;
 
 import entity.UsuarioEntity;
+import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
@@ -53,9 +54,20 @@ public class ControllerClientes {
         nombre.setCellValueFactory(new PropertyValueFactory<>("nombre"));
         usuario.setCellValueFactory(new PropertyValueFactory<>("usuario"));
         email.setCellValueFactory(new PropertyValueFactory<>("email"));
+
+        cargarCliente();
+
         configurarColumnaAcciones();
 
+    }
+    private void cargarCliente() {
 
+        try {
+            tablaClientes.setItems(usuarioDAO.listarClientes());
+
+        } catch (SQLException e) {
+            e.printStackTrace();
+        }
     }
 
     private void configurarColumnaAcciones() {
@@ -88,8 +100,8 @@ public class ControllerClientes {
     private void borrarPizza(UsuarioEntity cliente) {
 
         Alert confirmacion = new Alert(Alert.AlertType.CONFIRMATION);
-        confirmacion.setTitle("Dar de baja pizza");
-        confirmacion.setHeaderText("¿Deseas desactivar esta pizza?");
+        confirmacion.setTitle("Dar de baja Cliente");
+        confirmacion.setHeaderText("¿Deseas desactivar a este cliente?");
         confirmacion.setContentText(cliente.getNombre());
 
         if (confirmacion.showAndWait().orElse(ButtonType.CANCEL) == ButtonType.OK) {
@@ -101,4 +113,22 @@ public class ControllerClientes {
             }
         }
     }
+
+    public void buscarClientes(ActionEvent actionEvent) throws SQLException {
+
+           String busquedaCliente = buscarCliente.getText().trim();
+
+           try {
+               if(busquedaCliente.isEmpty()){
+                   cargarCliente();
+
+               }else {
+                   tablaClientes.setItems(UsuarioDAO.buscarClientePorNombre(busquedaCliente));
+
+               }
+           }catch (SQLException e){
+               e.printStackTrace();
+           }
+
+       }
 }

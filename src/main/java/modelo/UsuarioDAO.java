@@ -1,6 +1,10 @@
 package modelo;
 
 import entity.UsuarioEntity;
+import javafx.collections.FXCollections;
+import javafx.collections.ObservableList;
+import javafx.scene.control.TableColumn;
+import javafx.scene.control.TextField;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -9,10 +13,40 @@ import java.sql.SQLException;
 
 public class UsuarioDAO {
 
-    private ConexionBD conexionBD;
+    private static ConexionBD conexionBD;
 
     public UsuarioDAO(ConexionBD conexionBD) {
         this.conexionBD = conexionBD;
+    }
+
+    public static ObservableList<UsuarioEntity> buscarClientePorNombre(String nombre) throws SQLException {
+
+        ObservableList<UsuarioEntity> lista = FXCollections.observableArrayList();
+
+        String sql = "SELECT * FROM usuarios WHERE nombre LIKE ?";
+
+            Connection con = conexionBD.abrirConexion();
+            PreparedStatement ps = con.prepareStatement(sql);
+
+            ps.setString(1, "%" + nombre + "%");
+            ResultSet rs = ps.executeQuery();
+
+            while (rs.next()) {
+
+                UsuarioEntity clientes = new UsuarioEntity();
+
+                clientes.setId(rs.getInt("id"));
+                clientes.setNombre(rs.getString("nombre"));
+                clientes.setUsuario(rs.getString("usuario"));
+                clientes.setEmail(rs.getString("email"));
+                clientes.setPassword(rs.getString("password"));
+                clientes.setTipo(rs.getString("tipo"));
+                clientes.setActivo(rs.getBoolean("activo"));
+
+                lista.add(clientes);
+            }
+
+        return lista;
     }
 
 
@@ -101,5 +135,34 @@ public class UsuarioDAO {
 
             return ps.executeUpdate() > 0;
         }
+    }
+
+    public ObservableList<UsuarioEntity> listarClientes() throws SQLException {
+
+        ObservableList<UsuarioEntity> lista = FXCollections.observableArrayList();
+
+        String sql = "SELECT * FROM usuarios WHERE activo = true";
+
+        try (Connection con = conexionBD.abrirConexion();
+             PreparedStatement ps = con.prepareStatement(sql);
+             ResultSet rs = ps.executeQuery()) {
+
+            while (rs.next()) {
+
+                UsuarioEntity clientes = new UsuarioEntity();
+
+                clientes.setId(rs.getInt("id"));
+                clientes.setNombre(rs.getString("nombre"));
+                clientes.setUsuario(rs.getString("usuario"));
+                clientes.setEmail(rs.getString("email"));
+                clientes.setPassword(rs.getString("password"));
+                clientes.setTipo(rs.getString("tipo"));
+                clientes.setActivo(rs.getBoolean("activo"));
+
+                lista.add(clientes);
+            }
+        }
+
+        return lista;
     }
 }
